@@ -1,0 +1,11 @@
+/dist/
+/.build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.env*
+*.p12
+*.mobileprovision
+*.provisionprofile
+collections.json
+/Resources/AppIcon.icns
